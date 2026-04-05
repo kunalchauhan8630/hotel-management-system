@@ -145,7 +145,7 @@ public class check_in_details extends JFrame {
 
                         int paid = Integer.parseInt(deposit);
 
-                        // 🔥 FIXED LINE
+                        //  FIXED LINE
                         String query2 = "select * from room where room_number = '" + room + "'";
                         ResultSet rs2 = c.statement.executeQuery(query2);
 

@@ -98,21 +98,6 @@ public class addmin extends JFrame implements ActionListener{
         add(labelLogin);
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
         getContentPane().setBackground(new Color(3,45,48));
         setLayout(null);
         setSize(1950,1090);

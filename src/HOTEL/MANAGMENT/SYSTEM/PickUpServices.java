@@ -87,19 +87,6 @@ public class PickUpServices extends JFrame {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
         typeofcar = new JLabel("TYPE-OF-CAR :");
         typeofcar.setBounds(40,40,150,18);
         typeofcar.setFont(new Font("Tahoma", Font.BOLD, 17));
@@ -111,7 +98,6 @@ public class PickUpServices extends JFrame {
         choice.setBounds(200, 40,150,25);
         choice.setFont(new Font("Tahoma", Font.BOLD, 17));
         panel.add(choice);
-
         try{
             c = new DBConnection();
             String query = "select*from driver";
@@ -124,16 +110,12 @@ public class PickUpServices extends JFrame {
             e.printStackTrace();
 
         }
-
-
-
         JTable table = new JTable();
         table.setBackground(new Color(3, 45, 48));
         table.setForeground(Color.WHITE);
         JScrollPane sp = new JScrollPane(table);
         sp.setBounds(6, 233, 750, 100);
         panel.add(sp);
-
 
         try{
             c = new DBConnection();
@@ -147,10 +129,7 @@ public class PickUpServices extends JFrame {
 
 
 
-
-
-
-
+        
 
 //button
         displaybutton = new JButton("DISPLAY");
